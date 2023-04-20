@@ -9,4 +9,4 @@ No server-side communication. No client data is sent or saved on our servers.
 
 **Contact Us**
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us: [Doc To HTML Tool](#)
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us: [Doc To HTML Tool](https://github.com/Harmiticon/Doc-To-HTML-Tool/issues)
